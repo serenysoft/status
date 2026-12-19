@@ -1,7 +1,7 @@
 url: https://serenycrm.com/api/health
-status: down
-code: 521
-responseTime: 156
-lastUpdated: 2026-12-19T18:40:36.438Z
+status: up
+code: 200
+responseTime: 428
+lastUpdated: 2026-12-19T21:42:01.618Z
 startTime: 2025-11-18T20:13:01.977Z
 generator: Upptime <https://github.com/upptime/upptime>
